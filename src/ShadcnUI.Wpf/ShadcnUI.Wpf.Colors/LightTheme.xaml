@@ -1,0 +1,71 @@
+﻿<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+                xmlns:sys="clr-namespace:System;assembly=mscorlib">
+
+    <!-- =============== 【基础层】全局背景与文字 =============== -->
+    <!-- 页面/窗口主背景色 | Window.Background, Page.Background, Grid(根容器).Background -->
+    <Color x:Key="BackgroundColor">#FFFFFF</Color>
+    <SolidColorBrush x:Key="BackgroundBrush" Color="{StaticResource BackgroundColor}"/>
+
+    <!-- 全局主文本/图标颜色 | TextBlock.Foreground, Label.Foreground, Icon.Fill -->
+    <Color x:Key="ForegroundColor">#0A0A0A</Color>
+    <SolidColorBrush x:Key="ForegroundBrush" Color="{StaticResource ForegroundColor}"/>
+
+    <!-- =============== 【容器层】卡片与悬浮层 =============== -->
+    <!-- 卡片/面板背景 | Border.Background (Card容器), Grid.Background (内容区) -->
+    <Color x:Key="CardColor">#FFFFFF</Color>
+    <SolidColorBrush x:Key="CardBrush" Color="{StaticResource CardColor}"/>
+
+    <!-- 卡片内文字颜色 | TextBlock.Foreground (Card内), Label.Foreground (Card内) -->
+    <Color x:Key="CardForegroundColor">#0A0A0A</Color>
+    <SolidColorBrush x:Key="CardForegroundBrush" Color="{StaticResource CardForegroundColor}"/>
+
+    <!-- 悬浮层背景（Tooltip/ContextMenu）| Popup.Background, ContextMenu.Background -->
+    <Color x:Key="PopoverColor">#FFFFFF</Color>
+    <SolidColorBrush x:Key="PopoverBrush" Color="{StaticResource PopoverColor}"/>
+
+    <!-- =============== 【交互层】操作按钮与状态 =============== -->
+    <!-- 主操作色（高优先级按钮）| Button.Background (Primary), Hyperlink.Foreground -->
+    <Color x:Key="PrimaryColor">#3B82F6</Color>
+    <SolidColorBrush x:Key="PrimaryBrush" Color="{StaticResource PrimaryColor}"/>
+
+    <!-- Primary按钮上文字颜色 | Button.Foreground (Primary按钮) -->
+    <Color x:Key="PrimaryForegroundColor">#FFFFFF</Color>
+    <SolidColorBrush x:Key="PrimaryForegroundBrush" Color="{StaticResource PrimaryForegroundColor}"/>
+
+    <!-- 次要操作背景（中性按钮）| Button.Background (Secondary), ToggleButton.Background (非选中) -->
+    <Color x:Key="SecondaryColor">#F1F5F9</Color>
+    <SolidColorBrush x:Key="SecondaryBrush" Color="{StaticResource SecondaryColor}"/>
+
+    <!-- 次要文本/禁用态文字 | TextBlock.Foreground (辅助说明), Button.Foreground (Disabled) -->
+    <Color x:Key="MutedColor">#64748B</Color>
+    <SolidColorBrush x:Key="MutedBrush" Color="{StaticResource MutedColor}"/>
+
+    <!-- 装饰性强调色（徽章/高亮）| Badge.Background, HighlightedItem.Background -->
+    <Color x:Key="AccentColor">#F1F5F9</Color>
+    <SolidColorBrush x:Key="AccentBrush" Color="{StaticResource AccentColor}"/>
+
+    <!-- 危险操作色（删除/警告）| Button.Background (Destructive), MessageBox.Warning图标 -->
+    <Color x:Key="DestructiveColor">#EF4444</Color>
+    <SolidColorBrush x:Key="DestructiveBrush" Color="{StaticResource DestructiveColor}"/>
+
+    <!-- =============== 【边界层】边框与输入 =============== -->
+    <!-- 通用边框/分隔线 | Border.BorderBrush, Separator.Background, DataGrid.GridLinesBrush -->
+    <Color x:Key="BorderColor">#E2E8F0</Color>
+    <SolidColorBrush x:Key="BorderBrush" Color="{StaticResource BorderColor}"/>
+
+    <!-- 输入框背景（TextBox/ComboBox）| TextBox.Background, ComboBox.Background -->
+    <Color x:Key="InputColor">#FFFFFF</Color>
+    <SolidColorBrush x:Key="InputBrush" Color="{StaticResource InputColor}"/>
+
+    <!-- 焦点环/高亮边框（键盘导航）| Control.FocusVisualStyle, Validation.ErrorTemplate边框 -->
+    <Color x:Key="RingColor">#3B82F6</Color>
+    <SolidColorBrush x:Key="RingBrush" Color="{StaticResource RingColor}"/>
+
+    <!-- =============== 【主题元数据】运行时识别 =============== -->
+    <!-- 当前主题名称（代码中识别用）| 用于ThemeManager切换逻辑 -->
+    <sys:String x:Key="CurrentTheme">Light</sys:String>
+
+    <!-- 暗色模式标识（布尔值）| 用于触发器条件: {DynamicResource IsDarkTheme} -->
+    <sys:Boolean x:Key="IsDarkTheme">False</sys:Boolean>
+</ResourceDictionary>

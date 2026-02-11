@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="ShadcnUI.Wpf.Colors/ShadcnUI.Wpf.Colors.csproj" />
+  <Project Path="ShadcnUI.Wpf.Sample/ShadcnUI.Wpf.Sample.csproj" />
+  <Project Path="ShadcnUI.Wpf/ShadcnUI.Wpf.csproj" />
+</Solution>
